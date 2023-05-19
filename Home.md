@@ -29,9 +29,8 @@ PC방을 쉽고 간편하게 관리하실 수 있도록 도와드리겠습니다
 ## 3. [회고]()
 
 ### Who Are We
-1. 이시온 
-2. 이윤석
+1. [이시온]()
+2. [이윤석]()
 
-### Ainize 로 배포 링크
-[![Run on Ainize](https://ainize.ai/static/images/run_on_ainize_button.svg)](https://ainize.web.app/redirect?git_repo=github.com/minho-comcom-ai/cart_savior)
+
 
