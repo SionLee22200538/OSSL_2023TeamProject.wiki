@@ -5,14 +5,19 @@ PC방을 쉽고 간편하게 관리하실 수 있도록 도와드리겠습니다
 
 ### 목차
 [Home](#Home)
-[서비스](#서비스)
-[협업](#협업)
-[회고](#회고)
+
+[1.서비스](#서비스)
+
+[2.협업](#협업)
+
+[3.회고](#회고)
 
 
 
 
-## 0. [Home](https://github.com/SionLee22200538/OSSL_2023TeamProject)
+##  Home
+[Project Home](https://github.com/SionLee22200538/OSSL_2023TeamProject)
+
 
 ## 1. 서비스
 - [서비스 상세]()
