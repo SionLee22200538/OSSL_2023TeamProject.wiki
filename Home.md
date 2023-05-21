@@ -35,7 +35,7 @@ PC방을 쉽고 간편하게 관리하실 수 있도록 도와드리겠습니다
 
 ## 3. [회고]()
 
-### Who Are We
+## 4. 개발자
 1. [이시온](https://github.com/SionLee21)
 2. [이윤석](https://github.com/yoonsuk27)
 
