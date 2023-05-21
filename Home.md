@@ -23,7 +23,7 @@ PC방을 쉽고 간편하게 관리하실 수 있도록 도와드리겠습니다
 
 ## 1. 서비스
 - [서비스 상세](https://github.com/SionLee22200538/OSSL_2023TeamProject/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8#%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
-- [사용 가이드]()
+- [사용 가이드](https://github.com/SionLee22200538/OSSL_2023TeamProject/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [기술 상세]()
 
 
