@@ -37,6 +37,6 @@ PC방을 쉽고 간편하게 관리하실 수 있도록 도와드리겠습니다
 - [Restropect](https://github.com/SionLee22200538/OSSL_2023TeamProject/wiki/%ED%9A%8C%EA%B3%A0)
 
 ## 4. 개발자
--[Who are we](https://github.com/SionLee22200538/OSSL_2023TeamProject/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90)
+- [Who are we](https://github.com/SionLee22200538/OSSL_2023TeamProject/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90)
 
 
