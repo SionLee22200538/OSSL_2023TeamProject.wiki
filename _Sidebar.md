@@ -18,5 +18,4 @@
 - [Restropect](https://github.com/SionLee22200538/OSSL_2023TeamProject/wiki/%ED%9A%8C%EA%B3%A0)
 
 4.개발자
-1. [이시온](https://github.com/SionLee21)
-2. [이윤석](https://github.com/yoonsuk27)
+- [Who are we](https://github.com/SionLee22200538/OSSL_2023TeamProject/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90)
