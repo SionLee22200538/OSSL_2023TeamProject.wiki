@@ -2,7 +2,8 @@
 
 ![](https://1drv.ms/i/s!AqqmjbMdh_jvgeYZdCNBj0GZsiWsEA?e=EfCKMn)
 
-<img width="461" alt="화면 캡처 2023-05-22 06023733" src="https://github.com/SionLee22200538/OSSL_2023TeamProject/assets/95155630/0bd4df9f-2d4b-4cc9-b928-db82b5c9ca81">
+<img width="1000" alt="화면 캡처 2023-05-22 06023733" src="https://github.com/SionLee22200538/OSSL_2023TeamProject/assets/95155630/0bd4df9f-2d4b-4cc9-b928-db82b5c9ca81">
+
 복잡하고 보기 힘든 관리창은 이제 그만!
 PC방을 쉽고 간편하게 관리하실 수 있도록 도와드리겠습니다!
 
