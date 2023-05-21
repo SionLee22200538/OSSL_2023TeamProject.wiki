@@ -17,7 +17,7 @@ PC방을 쉽고 간편하게 관리하실 수 있도록 도와드리겠습니다
 
 
 
-##  Home
+## Project Home
 [Project Home](https://github.com/SionLee22200538/OSSL_2023TeamProject)
 
 
